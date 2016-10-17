@@ -4,5 +4,4 @@
 
 **Page Informations**
 
-* [Create Project](https://github.com/itucsdb1611/itucsdb1611/wiki/Create-Project)
-* [Search Project](https://github.com/itucsdb1611/itucsdb1611/wiki/Search-Project)
+* [Gülçin Baykal's Work](https://github.com/itucsdb1611/itucsdb1611/wiki/Gulcin-Baykal)
