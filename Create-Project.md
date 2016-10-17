@@ -1,5 +1,3 @@
 # Milestone 2
 
-"Create Project" Page
-
-![](https://postimg.org/image/cnmqkfoyz/)
+![](https://s17.postimg.org/prsax4h0v/create.png)
