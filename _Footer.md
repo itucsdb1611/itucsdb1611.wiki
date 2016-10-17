@@ -1,1 +1,1 @@
-This page is created by Gülçin Baykal
+This page is created for the project AcademicFreelance !
