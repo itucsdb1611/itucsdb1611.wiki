@@ -2,8 +2,8 @@
 
 "Personal > Profile" Page
 
-![](https://postimg.org/image/jiib6mvbf/)
+![](https://s9.postimg.org/nevn2mgb3/Profile.png)
 
 "Personal > My Issues" Page
 
-![](https://postimg.org/image/7r6f6bfbx/)
+![](https://s22.postimg.org/yp0c81zz5/Issues.png)
