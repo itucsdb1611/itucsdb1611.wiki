@@ -1,8 +1,8 @@
 # Milestone 4
 
-"Personal Site" Page(https://s14.postimg.org/4pzktzg29/1.png)
+"Personal Site"
 
-![](https://s22.postimg.org/ulg6wkr7l/1.png)
+![](https://s14.postimg.org/4pzktzg29/1.png)
 
 Following and Followers Counter
 "Personal Site" Page(Continue)
@@ -16,6 +16,5 @@ Following People
 All People in the Database to be deleted
 ![](https://s14.postimg.org/bpdmtcg0h/4.png)
 
-"Register Page"
-Create People
+"Register Page" || Create People
 ![](https://s14.postimg.org/47zu0e13l/5.png)
