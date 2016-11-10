@@ -17,4 +17,6 @@ All People in the Database to be deleted
 ![](https://s14.postimg.org/bpdmtcg0h/4.png)
 
 "Register Page" || Create People
+Following url can be used for register page. (Which means to create new person)
+http://itucsdb1611.mybluemix.net/register 
 ![](https://s14.postimg.org/47zu0e13l/5.png)
