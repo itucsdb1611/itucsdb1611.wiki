@@ -4,7 +4,7 @@
 General layout of CV Page
 ![](https://s22.postimg.org/ebqv3i7o1/0.png)
 
-There is two CV naming Programming and gaming. Let's choose gaming!
+There are two CVs naming Programming and gaming. Let's choose gaming!
 ![](https://s22.postimg.org/f2jl9aa1d/1.png)
 
 Education infomation of "gaming" CV is displayed.
