@@ -1,16 +1,22 @@
 # Milestone 5
 
+## Projects we have
 ![](https://s21.postimg.org/tetrrbew7/1.png)
+## Delete Project
 ![](https://s21.postimg.org/620bmjo6f/2.png)
+##Add Project
 ![](https://s21.postimg.org/5qiv9s7qf/3.png)
 ![](https://s21.postimg.org/adoxbjv3b/4.png)
+##Details of Project
 ![](https://s21.postimg.org/419s1ps13/5.png)
+##Update Project
 ![](https://s21.postimg.org/ozfxzsrvr/6.png)
 ![](https://s21.postimg.org/6xwt1zxuv/7.png)
+##Add Comment
 ![](https://s21.postimg.org/nzpn43cpz/8.png)
+##Show Comments, Delete Comment
 ![](https://s21.postimg.org/6npainj8n/9.png)
 ![](https://s21.postimg.org/kinl14dnr/10.png)
-![](https://s21.postimg.org/hd2zawv1j/11.png)
-![](https://s21.postimg.org/wzyu20y7b/12.png)
+##Update Comments
 ![](https://s21.postimg.org/dje4fi33b/13.png)
 ![](https://s21.postimg.org/lq6472t5z/14.png)
