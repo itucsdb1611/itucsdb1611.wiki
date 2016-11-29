@@ -20,4 +20,4 @@
 ![](https://s21.postimg.org/dje4fi33b/13.png)
 ![](https://s21.postimg.org/lq6472t5z/14.png)
 ##Delete Comment
-![](https://s21.postimg.org/6npainj8n/9.png)
+![](https://s22.postimg.org/f9hnbcqbl/image.png)
