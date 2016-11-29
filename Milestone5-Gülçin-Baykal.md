@@ -14,9 +14,10 @@
 ![](https://s21.postimg.org/6xwt1zxuv/7.png)
 ##Add Comment
 ![](https://s21.postimg.org/nzpn43cpz/8.png)
-##Show Comments, Delete Comment
+##Show Comments
 ![](https://s21.postimg.org/6npainj8n/9.png)
-![](https://s21.postimg.org/kinl14dnr/10.png)
-##Update Comments
+##Update Comment
 ![](https://s21.postimg.org/dje4fi33b/13.png)
 ![](https://s21.postimg.org/lq6472t5z/14.png)
+##Delete Comment
+![](https://s21.postimg.org/6npainj8n/9.png)
