@@ -8,7 +8,7 @@ Adding "Merhaba" as a comment
 
 ![](https://s13.postimg.org/6t8rklepz/merhaba_is_added.png)
 
-Before Deleting "Merhaba"
+Before Deleting "Merhaba" (Pressing 'x' button under the '+' button)
 
 ![](https://s11.postimg.org/exc50j403/delete_merhaba.png)
 
@@ -16,7 +16,7 @@ After "Merhaba" is deleted
 
 ![](https://s18.postimg.org/673zkztkp/after_merhaba_is_deleted.png)
 
-Updating "Welcome"
+Updating "Welcome" ('+' button is pressed)
 
 ![](https://s14.postimg.org/l31p7cstt/update_welcome.png)
 
