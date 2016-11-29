@@ -21,3 +21,5 @@
 ![](https://s21.postimg.org/lq6472t5z/14.png)
 ##Delete Comment
 ![](https://s22.postimg.org/f9hnbcqbl/image.png)
+
+Note: There is a problem that first comment cannot be deleted or updated. The problem will be solved as soon as possible
