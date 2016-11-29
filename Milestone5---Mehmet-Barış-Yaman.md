@@ -27,8 +27,8 @@ After updating "Welcome"
 
 #LANGUAGES TABLE
 
-After clicking the 'Lets look at your CV' which is in the green part of the photo below
-Languages are added using the add button shown in photo below
+After clicking the 'Lets look at your CV' which is in the green part of the photo below, 
+ languages can be added using the add button shown in photo
 
 ![](https://s14.postimg.org/9w4wa5c01/language_add_button.png)
 
@@ -40,7 +40,7 @@ English language is added
 
 ![](https://s15.postimg.org/tzeey6b7f/english_language_is_added.png)
 
-Deleting English Language
+Deleting English Language ('x' button is pressed near the tuple object)
 
 ![](https://s17.postimg.org/4ufq7ij33/delete_english_lang.png)
 
@@ -48,7 +48,7 @@ After English Language is deleted
 
 ![](https://s15.postimg.org/qqymeg2m3/after_delete_english.png)
 
-Update German Language
+Updating German Language ('squared by pencil' button is pressed near the tuple object)
 
 ![](https://s16.postimg.org/dnryaezz9/update_german_lang.png)
 
