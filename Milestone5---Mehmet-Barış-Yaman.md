@@ -1,5 +1,7 @@
 #PERSONCOMMENT TABLE
 
+#OLD VERSION
+
 Adding "Merhaba" as a comment
 
 ![](https://s18.postimg.org/l85tipvax/add_merhaba.png)
@@ -23,6 +25,12 @@ Updating "Welcome" ('+' button is pressed)
 After updating "Welcome"
 
 ![](https://s21.postimg.org/r4xaamvp3/after_update_welcome.png)
+
+#NEW VERSION
+
+After making interface adjustments, new buttons used for update, delete and insert operations is looked as the photo below. The functionality of these operations stays same. 
+
+![](https://s15.postimg.org/b6tsadfl7/kullan.png)
 
 
 #LANGUAGES TABLE
