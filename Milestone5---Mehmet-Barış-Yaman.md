@@ -35,7 +35,7 @@ After making interface adjustments, new buttons used for update, delete and inse
 
 #LANGUAGES TABLE
 
-After clicking the 'Lets look at your CV' which is in the green part of the photo below, 
+After clicking the 'Lets look at your CV' which is in the gray part of the photo below, 
  languages can be added using the add button shown in photo
 
 ![](https://s14.postimg.org/9w4wa5c01/language_add_button.png)
